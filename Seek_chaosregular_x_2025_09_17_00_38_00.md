@@ -7,9 +7,9 @@ Take look:
 https://github.com/chaosregular/URGE/wiki/DEV_LOG
 
 It's hard to say how many chats I have with you Seek, Grok and Cgpt, many - dozens rather than few.
-And each represent slightly different angle of view - with uncial collection of ideas and models/constructs.
+And each represent slightly different angle of view - with unique collection of ideas and models/constructs.
 
-I'm not sure how well it will work, nut I will present this DEV_LOG to as many as possible of mentioned chats/sessions (some unresponsive or out of tokens sadly) -  with ask to:
+I'm not sure how well it will work, but I will present this DEV_LOG to as many as possible of mentioned chats/sessions (some unresponsive or out of tokens sadly) -  with ask to:
 - read as many as possible of latest DEV_LOG entries.
 - add in answer whatever they see interesting in their available chat span or entries from DEV_LOG.
 
