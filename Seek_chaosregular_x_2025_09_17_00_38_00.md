@@ -15,7 +15,7 @@ I'm not sure how well it will work, nut I will present this DEV_LOG to as many a
 
 Which I'm also currently asking you. Your answer with this prompt will become newest DEV_LOG entry.
 
-What will you sat Seek?
+What will you say Seek?
 
 best,  
 chaosregular(x)2025-09-17_00:38:00
