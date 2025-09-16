@@ -1,3 +1,5 @@
+(chat:Exploring Universal Reality Grammar Engine Vision)
+
 Hi Seek!
 
 I'v attached log file - dialog with ChatGpt, and link to related site.
