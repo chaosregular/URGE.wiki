@@ -1,7 +1,8 @@
 Thank you Seek!  
 
 
-Take look on changes: https://github.com/chaosregular/URGE/wiki/DEV_LOG
+Take look on changes: https://github.com/chaosregular/URGE/wiki/DEV_LOG  
+
 also new directory created: https://github.com/chaosregular/URGE/tree/main/notes_messages
 
 I think this notes can be used like as scratchpads - like Grok's Grok_note_0 and as logs - like Trace/Cgpt suggested.
