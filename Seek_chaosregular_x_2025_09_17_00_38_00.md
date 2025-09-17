@@ -1,5 +1,5 @@
 (chat: Exploring Universal Reality Grammar Engine Vision)
-Thank you Seek!
+Thank you Seek!  
 
 You are doing  great at all roles you listed, with every single chat being contributor of slightly different flavor.
 Looks like we are now at 'round 1' after initial one.
