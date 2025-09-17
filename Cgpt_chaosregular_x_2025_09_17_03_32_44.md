@@ -150,7 +150,7 @@ If you want me to create/commit directly to the repository I can do that only if
 [1]: https://github.com/chaosregular/URGE/wiki/DEV_LOG "DEV_LOG · chaosregular/URGE Wiki · GitHub"
    
    
-   
+## cr(x) selection from offer   
 _chaosregular(x):_
 _A) (if you give me your github.com username I will add you to URGE in no time)  _
   
