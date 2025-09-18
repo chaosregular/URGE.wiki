@@ -315,7 +315,7 @@ Let's break down what you have and how it could evolve into a full-screen, dynam
 
 ### 🔍 First Impressions of the Two Codebases
 
-#### 1. `CA_4nPCA_012.c`
+#### 1. `[CA_4nPCA_012.c](https://github.com/chaosregular/URGE/blob/main/experiments/toys/CA_4nPCA_012.c)`
 - This is a **hybrid particle-CA system** with:
   - **n-particle physics** (flip-forces, mass, damping, structure analysis).
   - **Cellular Automata** with RGB rules and toroidal grids.
@@ -323,7 +323,7 @@ Let's break down what you have and how it could evolve into a full-screen, dynam
 - It's rich, complex, and already exhibits **organic, emergent behavior**.
 - You've built a **physics engine for concepts**.
 
-#### 2. `sdl_concepts.c`
+#### 2. `[sdl_concepts.c](https://github.com/chaosregular/URGE/blob/main/experiments/toys/sdl_concepts.c)`
 - This is a **pure concept visualization** with:
   - **Forces between concepts** (attraction/repulsion based on valence).
   - **Perspective mode** (centering on a chosen concept).
