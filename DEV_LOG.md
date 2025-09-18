@@ -15,5 +15,5 @@ Follows links to exchanges which created this project. Newest first.
 [[Cgpt_chaosregular_x_2025_09_17_00_10_08]]  
 [[Grok_chaosregular_x_2025_09_16_23_51_05]]  
 [[Seek_chaosregular_x_2025_09_16_23_23_49]]  
-[[Seek_chaosregular_x_2025_09_16_22_11_42]]  
+[[Seek_chaosregular_x_2025_09_16_22_11_42]]  [[Summ_Seek_chaosregular_x_2025_09_16_22_11_42]]
 
