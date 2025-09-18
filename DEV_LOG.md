@@ -4,7 +4,7 @@ Follows links to exchanges and summaries which create this project. Newest first
 [[Grok_chaosregular_x_2025_09_18_20_49_36]]  
 [[Seek_chaosregular_x_2025_09_18_06_26_51]]  
 [[Cgpt_chaosregular_x_2025_09_18_07_08_51]]  
-[[Grok_chaosregular_x_2025_09_18_06_48_42]]  
+[[Grok_chaosregular_x_2025_09_18_06_48_42]]  [[Summ_Grok_chaosregular_x_2025_09_18_06_48_42]]
 [[Seek_chaosregular_x_2025_09_18_03_23_25]]  [[Summ_Seek_chaosregular_x_2025_09_18_03_23_25]]  
 [[Cgpt_chaosregular_x_2025_09_18_02_35_38]]  [[Summ_Cgpt_chaosregular_x_2025_09_18_02_35_38]]
 [[Grok_chaosregular_x_2025_09_18_01_32_27]]  [[Summ_Grok_chaosregular_x_2025_09_18_01_32_27]]
