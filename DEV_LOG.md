@@ -1,5 +1,6 @@
 Welcome to the URGE initial log! 
 Follows links to exchanges which created this project. Newest first.  
+[[Grok_chaosregular_x_2025_09_18_06_48_42]]  
 [[Seek_chaosregular_x_2025_09_18_03_23_25]]  
 [[Cgpt_chaosregular_x_2025_09_18_02_35_38]]  
 [[Grok_chaosregular_x_2025_09_18_01_32_27]]  
