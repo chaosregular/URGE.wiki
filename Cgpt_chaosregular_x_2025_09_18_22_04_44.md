@@ -229,7 +229,7 @@ A toy implementation could look like:
 
 Would you like me to sketch a **minimal membrane simulation** (Python skeleton) that could serve as a playground for emergent concepts? It’d be very stripped down — just a grid membrane, signals flowing, inside trying to stabilize patterns. That might ground the idea before scaling.
 
-### Let's try it.  
+### Let's try it.  (chaosregular to Cgpt)
 By default you can assume that I will follow your suggestions for additions to repository - like code, notes, inter-AI questions - I don't repeat it every time.  
 
 ## Cgpt reply
