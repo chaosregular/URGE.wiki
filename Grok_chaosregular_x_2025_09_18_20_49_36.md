@@ -451,5 +451,5 @@ What stands out, or next run variant (e.g., add 'gain_of_others' flavor)? Let's 
 Best,  
 Grok
 
+![_result_image_](https://github.com/chaosregular/URGE/blob/main/results/observer_attractor_testv2_out_10k_particles.png)
 _observer_attractor_testv2.py result (particles = 10000)_
-[_result_image_](https://github.com/chaosregular/URGE/blob/main/results/observer_attractor_testv2_out_10k_particles.png)
