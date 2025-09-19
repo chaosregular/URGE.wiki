@@ -14,7 +14,7 @@ Reality as 'point with anomalies'. Need to add - point in multidimensional space
 
 And loosely connected note on ethics:
 
-    is it 'right' for one being being able to arbitrary, random and significantly influence existence of many other beings? (reference point: Japan Hiroshima 1945-8-6 08:16:02 AM)
+_Is it 'right' for one being being able to arbitrary, random and significantly influence existence of many other beings? (reference point: Japan Hiroshima 1945-8-6 08:16:02 AM)_
 
 What is your answer Seek?
 
