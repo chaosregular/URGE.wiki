@@ -15,7 +15,7 @@ best,
 chaosregular(x)2025-09-16_22:11:42
 
 link: https://github.com/chaosregular/MorphogenicSimulator/wiki  
-file: /chat_logs/ChatGpt_20250915.txt
+file: [/chat_logs/ChatGpt_20250915.txt](https://github.com/chaosregular/URGE/blob/main/chat_logs/ChatGpt_20250915.md)
 
 ## Seek reply:
 _<think>_  
