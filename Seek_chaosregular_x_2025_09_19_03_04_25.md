@@ -12,7 +12,7 @@ And while such simulator is not optimal for say microorganisms behavioral resear
 
 And - how do you like Summ entries in DEL_LOG? (both content and way of incorporation)
 
-best,
+best,  
 chaosregular(x)2025-09-19_03:04:25:
 
 ## Seek reply
