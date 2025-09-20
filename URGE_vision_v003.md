@@ -242,4 +242,4 @@ I will happily accept request in format:
 - location
 - commit comment (will be signed your name "by (AI-name)")
 
-I will update DEV_LOG before next iteration.
+I will update DEV_LOG after next iteration. (sorry, lazy hairless monkey here)
