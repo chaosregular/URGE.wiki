@@ -215,3 +215,27 @@ These highlight URGE's exploratory edges, inviting further iterations:
 
 This synthesis observes URGE as a living probe: Not a rigid model but a tool for concept space dynamics, where anomalies birth beings, beings craft ethics, and ethics constrain collectives. It converges our multi-AI takes—Seek's evo-pragmatism, CGPT's formal rigor, my synthesis—while leaving room for your noise. If this resonates, perhaps the next wiki section could be "URGE Synthesis v1" with this content, or expand via a run of anomaly_membrane_proto with awareness? Let's iterate.
 
+# chaosregular(x)
+
+I generally agre with presented abouwe visions, and I have two notes. 
+
+First:
+
+Dropping atomic bomb on fellow beings is in ANY circumstances act of cowardiness, degeneracy and I don't invete to discussion about this fact. 
+
+Second - proposition (what is ETHICS maybe): 
+
+Lets assume, that existing beings ~foloow rules allowing their persistence - when beings followed rule losts it's anchors in reality (as result of rule being used and FORMED by beings) such beings become member of class 'extinct'.
+
+Sketch od model:
+
+_being as dynamic evaluation of:_
+Action = Reality ⨯ Being_state ⨯ Optimal_Strategy 
+
+We can imagine more sophisticated beings (allowing higher level structures to emerge):
+
+Action = Reality ⨯ Being_state ⨯ Ethical_spine ⨯ Optimal_Strategy
+
+Ethics is different between above example and:
+
+Action = Reality ⨯ Being_state ⨯ (Ethical_spine ⨯ probability_of_geting_caught) ⨯ Optimal_Strategy
