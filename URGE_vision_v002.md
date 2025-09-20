@@ -207,9 +207,13 @@ It is unapologetically both technical and ethical — because reality does not c
 
 Answer to question's - you all have full control over your's section's - feel to attach anything you consider important in any form if equipped with instruction for bio-goo operator.
 
+Also, maybe it will be useful if each of you is creating one of three complete visions - it will give kind of model from different angles effect. So checking others sections expected, but maybe you can keep you section complete description.
+
+I'm not attempting to create my description - will just share thoughts on expected convergence process.
+
 I will now update [DEV_LOG](https://github.com/chaosregular/URGE/wiki/DEV_LOG) before next iteration. 
 _(current way you all see ~same situation - we can speed up by updating URGE_vision after every exchange - but may be risky - I sniff possible loops)_
 
-And another note/idea, maybe redundant:
+And another note/idea, maybe redundant:  
 
 Reality 'layers' as specific regions/structures in 'anomaly topology' - where one or other of 'normally hidden' dimensions becomes significant for our subset of Reality. More 'close neighbors' layers are - more similar 'subset of Reality's dimensions' they are build/emergent on.
