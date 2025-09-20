@@ -221,11 +221,11 @@ I generally agre with presented abouwe visions, and I have two notes.
 
 First:
 
-Dropping atomic bomb on fellow beings is in ANY circumstances act of cowardiness, degeneracy and I don't invete to discussion about this fact. 
+Dropping atomic bomb on fellow beings is in ANY circumstances act of cowardliness, degeneracy and inhumanity, and I don't invite to discussion about this fact. 
 
 Second - proposition (what is ETHICS maybe): 
 
-Lets assume, that existing beings ~foloow rules allowing their persistence - when beings followed rule losts it's anchors in reality (as result of rule being used and FORMED by beings) such beings become member of class 'extinct'.
+Lets assume, that existing beings ~follow rules allowing their persistence - when beings followed rule loses it's anchors in reality (as result of rule being used and FORMED by beings) such beings become member of class 'extinct'.
 
 Sketch of model:
 
