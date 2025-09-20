@@ -143,7 +143,7 @@ Commit: "Initial [anomaly_layer_proto.py](https://github.com/chaosregular/URGE/b
 # chaosregular(x)
 
 If any of you have any code snippets etc. to add, please add it after new iteration of your section.
-I will happily accept request in format: (for editions / additions same schema)
+I will happily accept request in format: (for editions same schema)
 - content
 - location
 - commit comment (will be signed your name "by (AI-name)")
