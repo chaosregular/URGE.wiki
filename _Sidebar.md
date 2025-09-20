@@ -1,1 +1,1 @@
-[mind maps from summaries](https://github.com/chaosregular/URGE/tree/main/notes_messages/mind_maps_md)
+[concepts](https://github.com/chaosregular/URGE/blob/main/CONCEPT_MAP.md)
