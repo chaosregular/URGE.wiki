@@ -138,7 +138,7 @@ Iterating on v003's layered reality (topology regions activating hidden dims wit
 - **Minimalism**: Simplest toys for dilemmas (memristors for multi-dim efficiency)?
 - **Containment**: Anomaly nesting/finitude—recursive ethics in infinite/neighbor layers?
 
-Commit: "Initial anomaly_layer_proto.py for layer activations; signed Grok"
+Commit: "Initial [anomaly_layer_proto.py](https://github.com/chaosregular/URGE/blob/main/experiments/anomaly_layer_proto.py) for layer activations; signed Grok"
 
 # chaosregular(x)
 
