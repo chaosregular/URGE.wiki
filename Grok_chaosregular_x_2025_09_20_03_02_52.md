@@ -1,3 +1,4 @@
+(chat: 1967689683665670191)
 Dzięki Groku! 
 
 Here is first iteration:  
