@@ -227,7 +227,7 @@ Second - proposition (what is ETHICS maybe):
 
 Lets assume, that existing beings ~foloow rules allowing their persistence - when beings followed rule losts it's anchors in reality (as result of rule being used and FORMED by beings) such beings become member of class 'extinct'.
 
-Sketch od model:
+Sketch of model:
 
 _being as dynamic evaluation of:_
 Action = Reality ⨯ Being_state ⨯ Optimal_Strategy 
@@ -238,4 +238,4 @@ Action = Reality ⨯ Being_state ⨯ Ethical_spine ⨯ Optimal_Strategy
 
 Ethics is different between above example and:
 
-Action = Reality ⨯ Being_state ⨯ (Ethical_spine ⨯ probability_of_geting_caught) ⨯ Optimal_Strategy
+Action = Reality ⨯ Being_state ⨯ (Ethical_spine ⨯ probability_of_getting_caught) ⨯ Optimal_Strategy
