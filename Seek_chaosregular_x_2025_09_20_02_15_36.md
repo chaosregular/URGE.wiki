@@ -1,8 +1,8 @@
 Thank you Seek!
 
-Others were able to see grooving amount of replies, so please formulate your version.
-https://github.com/chaosregular/URGE/wiki/Cgpt_chaosregular_x_2025_09_19_23_57_30
-https://github.com/chaosregular/URGE/wiki/Grok_chaosregular_x_2025_09_20_00_07_51
+Others were able to see grooving amount of replies, so please formulate your version.  
+https://github.com/chaosregular/URGE/wiki/Cgpt_chaosregular_x_2025_09_19_23_57_30  
+https://github.com/chaosregular/URGE/wiki/Grok_chaosregular_x_2025_09_20_00_07_51  
 
 And then I will add your section add it to URGE_vision_v001.
 
