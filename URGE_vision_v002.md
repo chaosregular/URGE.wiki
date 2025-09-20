@@ -212,4 +212,4 @@ _(current way you all see ~same situation - we can speed up by updating URGE_vis
 
 And another note/idea, maybe redundant:
 
-Reality 'layers' as specific regions/structures in 'anomaly topology' - where one or other of 'normally hidden' dimensions becomes significant for our subset of Reality.
+Reality 'layers' as specific regions/structures in 'anomaly topology' - where one or other of 'normally hidden' dimensions becomes significant for our subset of Reality. More 'close neighbors' layers are - more similar 'subset of Reality's dimensions' they are build/emergent on.
