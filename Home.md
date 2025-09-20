@@ -3,3 +3,4 @@ Welcome to the URGE wiki!
 
 [[Multi-Being Anomaly Synthesis](Multi_Being_Anomaly_Synthesis)]  
 
+[[URGE vision v001](URGE_vision_v001)]
