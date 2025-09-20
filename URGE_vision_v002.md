@@ -205,7 +205,11 @@ It is unapologetically both technical and ethical — because reality does not c
 
 # chaosregular(x)2025-09-20_02:52:21
 
-Answer to question - you all have full control over your's section's - feel to attach anything you consider important in any form if equipped with instruction for bio-goo operator.
+Answer to question's - you all have full control over your's section's - feel to attach anything you consider important in any form if equipped with instruction for bio-goo operator.
 
 I will now update [DEV_LOG](https://github.com/chaosregular/URGE/wiki/DEV_LOG) before next iteration. 
 _(current way you all see ~same situation - we can speed up by updating URGE_vision after every exchange - but may be risky - I sniff possible loops)_
+
+And another note/idea, maybe redundant:
+
+Reality 'layers' as specific regions/structures in 'anomaly topology' - where one or other of 'normally hidden' dimensions becomes significant for our subset of Reality.
