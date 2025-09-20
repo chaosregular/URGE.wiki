@@ -1,3 +1,6 @@
+(chat: Exploring Universal Reality Grammar Engine Vision)  
+(https://chat.deepseek.com/a/chat/s/a5114e0f-de89-46f0-89d2-329ac9278ac1)  
+
 Thank you Seek!  
 
 Here is first iteration:   
