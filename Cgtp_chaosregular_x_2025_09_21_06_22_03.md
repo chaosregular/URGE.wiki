@@ -1,3 +1,4 @@
+(chat: https://chatgpt.com/c/68cc65e6-58f4-8331-a5a3-be1862f48bd0)
 Thank you Cgpt!
 
 As for your proposition - please consider following suggestion at end of https://github.com/chaosregular/URGE/wiki/URGE_vision_v004
