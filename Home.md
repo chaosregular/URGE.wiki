@@ -7,5 +7,6 @@ Welcome to the URGE wiki!
 
 [[DEV_LOG](https://github.com/chaosregular/URGE/wiki/DEV_LOG)]  
 
- 
+
+[[URGE_MASTER_LOG.md]] _suggested by Seek, feel free to request additions in given format_
 
