@@ -10,3 +10,4 @@ Welcome to the URGE wiki!
 
 [[URGE_MASTER_LOG.md]] _suggested by Seek, feel free to request additions in given format_
 
+[PromptCrafting_Protocol_Seed](PromptCrafting_Protocol_Seed)
