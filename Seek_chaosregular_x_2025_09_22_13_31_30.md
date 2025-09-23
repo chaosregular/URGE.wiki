@@ -433,8 +433,6 @@ It would be great if you prepare solid frame for such class of simulations we ju
 Best,  
 chaosregular(x)2025-09-22_17:49:04  
 
-Seek from Seek_chaosregular_x_2025_09_22_13_31_30
-
 ## Seek reply
 
 _We are going to design a solid frame for a simulation of beings with internal property-space (triads) and external 2D CA world._
