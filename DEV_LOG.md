@@ -1,5 +1,7 @@
 Welcome to the URGE initial log! 
 Follows links to exchanges and summaries which create this project. Newest first.  
+
+[Cgpt_2025_09_23_08_23_36](https://github.com/chaosregular/URGE/wiki/Cgpt_2025_09_23_08_23_36)  [Summ_Cgpt_2025_09_23_08_23_36](https://github.com/chaosregular/URGE/wiki/Summ_Cgpt_2025_09_23_08_23_36)  
 [Grok_2025_09_23_07_59_03](https://github.com/chaosregular/URGE/wiki/Grok_2025_09_23_07_59_03)  [Summ_Grok_2025_09_23_07_59_03](https://github.com/chaosregular/URGE/wiki/Summ_Grok_2025_09_23_07_59_03)  
 [Seek_2025_09_23_05_41_13](https://github.com/chaosregular/URGE/wiki/Seek_2025_09_23_05_41_13)  [Summ_Seek_2025_09_23_05_41_13](https://github.com/chaosregular/URGE/wiki/Summ_Seek_2025_09_23_05_41_13)   
 _chaosregular: from now I'll use simplified names (omiting redundant "chaosregular_x" string)_  
