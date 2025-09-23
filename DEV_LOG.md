@@ -1,6 +1,6 @@
 Welcome to the URGE initial log! 
 Follows links to exchanges and summaries which create this project. Newest first.  
-
+[URGE_Intro_v001](https://github.com/chaosregular/URGE/wiki/URGE_Intro_v001)  [Summ_URGE_Intro_v001](https://github.com/chaosregular/URGE/wiki/Summ_URGE_Intro_v001)  
 [Seek_2025_09_23_11_14_11](https://github.com/chaosregular/URGE/wiki/Seek_2025_09_23_11_14_11)  [Summ_Seek_2025_09_23_11_14_11](https://github.com/chaosregular/URGE/wiki/Summ_Seek_2025_09_23_11_14_11)  
 [PromptCrafting_Protocol_contraption_v001](https://github.com/chaosregular/URGE/wiki/PromptCrafting_Protocol_contraption_v001)  [Summ_PromptCrafting_Protocol_contraption_v001](https://github.com/chaosregular/URGE/wiki/Summ_PromptCrafting_Protocol_contraption_v001)  
 [Cgpt_2025_09_23_08_23_36](https://github.com/chaosregular/URGE/wiki/Cgpt_2025_09_23_08_23_36)  [Summ_Cgpt_2025_09_23_08_23_36](https://github.com/chaosregular/URGE/wiki/Summ_Cgpt_2025_09_23_08_23_36)  
