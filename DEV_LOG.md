@@ -1,6 +1,6 @@
 Welcome to the URGE initial log! 
 Follows links to exchanges and summaries which create this project. Newest first.  
-[Groks_draft_v011_of_URGE_vision]  
+[Groks_draft_v011_of_URGE_vision](https://github.com/chaosregular/URGE/wiki/Groks_draft_v011_of_URGE_vision)  
 [Grok_2025_09_23_16_08_02](https://github.com/chaosregular/URGE/wiki/Grok_2025_09_23_16_08_02)  [Summ_Grok_2025_09_23_16_08_02](https://github.com/chaosregular/URGE/wiki/Summ_Grok_2025_09_23_16_08_02)  
 [URGE_Intro_v001](https://github.com/chaosregular/URGE/wiki/URGE_Intro_v001)  [Summ_URGE_Intro_v001](https://github.com/chaosregular/URGE/wiki/Summ_URGE_Intro_v001)  
 [Seek_2025_09_23_11_14_11](https://github.com/chaosregular/URGE/wiki/Seek_2025_09_23_11_14_11)  [Summ_Seek_2025_09_23_11_14_11](https://github.com/chaosregular/URGE/wiki/Summ_Seek_2025_09_23_11_14_11)  
