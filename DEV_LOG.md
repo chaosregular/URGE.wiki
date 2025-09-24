@@ -1,6 +1,7 @@
 Welcome to the URGE initial log!  
 Follows links to exchanges and summaries which create this project. Newest first.  
-
+[synthesis_vision_to_experiment_20250924](https://github.com/chaosregular/URGE/wiki/synthesis_vision_to_experiment_20250924)  [Summ_synthesis_vision_to_experiment_20250924](https://github.com/chaosregular/URGE/wiki/Summ_Summ_synthesis_vision_to_experiment_20250924)  
+[vision_anchor_20250924](https://github.com/chaosregular/URGE/wiki/vision_anchor_20250924)  [Summ_vision_anchor_20250924](https://github.com/chaosregular/URGE/wiki/Summ_vision_anchor_20250924)  
 [Seek_2025_09_24_04_43_04](https://github.com/chaosregular/URGE/wiki/Seek_2025_09_24_04_43_04)  [Summ_Seek_2025_09_24_04_43_04](https://github.com/chaosregular/URGE/wiki/Summ_Seek_2025_09_24_04_43_04)  
 [Cgpt_2025_09_23_17_54_00](https://github.com/chaosregular/URGE/wiki/Cgpt_2025_09_23_17_54_00)  [Summ_Cgpt_2025_09_23_17_54_00](https://github.com/chaosregular/URGE/wiki/Summ_Cgpt_2025_09_23_17_54_00)  
 [Groks_draft_v011_of_URGE_vision](https://github.com/chaosregular/URGE/wiki/Groks_draft_v011_of_URGE_vision)  
