@@ -1,4 +1,4 @@
-Welcome to the URGE initial log! 
+Welcome to the URGE initial log!  
 Follows links to exchanges and summaries which create this project. Newest first.  
 
 [Seek_2025_09_24_04_43_04](https://github.com/chaosregular/URGE/wiki/Seek_2025_09_24_04_43_04)  [Summ_Seek_2025_09_24_04_43_04](https://github.com/chaosregular/URGE/wiki/Summ_Seek_2025_09_24_04_43_04)  
