@@ -1,5 +1,7 @@
 Welcome to the URGE wiki!  
 
+[DEV_LOG_format_test](https://github.com/chaosregular/URGE/wiki/DEV_LOG_format_test)
+
 [URGE vision v004](https://github.com/chaosregular/URGE/wiki/URGE_vision_v004)  [Summ_v1_v4](https://github.com/chaosregular/URGE/wiki/Summ_v1_v4)  
 [URGE vision v003](https://github.com/chaosregular/URGE/wiki/URGE_vision_v003)  
 [URGE vision v002](https://github.com/chaosregular/URGE/wiki/URGE_vision_v002)  
