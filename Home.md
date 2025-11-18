@@ -2,6 +2,8 @@ Welcome to the URGE wiki!
 
 [Core Principles](https://github.com/chaosregular/URGE/wiki/Philosophical_Foundations.md)
 
+[Currently more activity here](https://github.com/chaosregular/MorphogenicSimulator/wiki/DEVLOG)
+
 See also [here](https://github.com/chaosregular/MorphogenicSimulator/wiki) and [here](https://github.com/chaosregular/MorphogenicSimulator/wiki/DEVLOG)   
 
 [URGE vision v004](https://github.com/chaosregular/URGE/wiki/URGE_vision_v004)  [Summ_v1_v4](https://github.com/chaosregular/URGE/wiki/Summ_v1_v4)  
